@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student List</title>
+</head>
+<body>
+    <h2>All Students</h2>
+
+    <a href="/add">Add New Student</a>
+
+    <ul>
+        <% students.forEach(student => { %>
+            <li>
+                <%= student.name %> - 
+                <%= student.email %> - 
+                <%= student.course %>
+
+                <a href="/delete/<%= student._id %>">Delete</a>
+            </li>
+        <% }) %>
+    </ul>
+</body>
+</html>
